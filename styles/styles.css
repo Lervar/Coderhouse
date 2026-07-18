@@ -45,7 +45,6 @@ header{
     background-color: var(--color-fondo);
     border-bottom: 0.5px solid var(--color-texto);
     display: flex;
-    justify-content: space-between;
     align-items:center;
     gap: 1rem;
     flex-direction: column;
@@ -88,15 +87,15 @@ a {
 
 main{
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20rem;
+    padding: 2rem 0;
     background-color: var(--color-fondo);
-    padding: 1.25rem;
-    width: 90%;
-    max-width: var(--ancho-maximo);
-    margin: 0 auto;
 }
 
 main section{
-    margin-top: 1rem;
+    margin-bottom: 2rem;
 }
 
 img{
@@ -157,22 +156,23 @@ figcaption {
 /*===========================
      Utilidades/ Clases
 ===========================*/
-.text-center {
-    text-align: center;
+
+/*contenedor base para contenidos*/
+.container {
+    width: 90%;
+    max-width: var(--ancho-maximo);
+    margin: 0 auto;
 }
 
-.oculto {
-    display: none;
-}
-
-/*espacio para fotos de sucursales*/
+/*espacio para fotos de sucursales en section en sobre nosotros*/
 .img-filas h2 {
     margin-bottom: 1.25rem;
 }
 
+/*manejo de imagenes dentro de div en sobre nosotros*/
 .sucursales {
     display: flex;
-    gap: 3rem;
+    gap: 1.25rem;
     justify-content: center;
     flex: 1;
     padding: 0px 0px 20px 0px;
@@ -190,14 +190,11 @@ figcaption {
     margin-bottom: 10px;
 }
 
-.espacio-abajo{
-    padding-bottom: 1.25rem;
-}
-
+/*espacio de abajo para imagen de contacto*/
 .espacio-general {
     margin: 20px;
 }
-
+/*manejo de logo en todas las paginas*/
 .logo {
     width: 200px;
     height: auto;
