@@ -1,0 +1,189 @@
+/*===========================
+    Importacion de fuentes
+===========================*/
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+/*"Inter", sans-serif;*/
+
+/*===========================
+        Variables CSS 
+===========================*/
+:root{
+    --fuente-principal: "Inter", sans-serif;
+    --color-principal: #3e6990;
+    --color-secundario: #023618;
+    --color-terciario: #c3423f;
+    --color-texto: #020202;
+    --color-fondo: #f1edee;
+
+    --ancho-maximo: 1200px;
+    --radio-borde: 8px;
+}
+
+/*===========================
+        Reset CSS 
+===========================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*===========================
+    Estilos y sus secciones 
+===========================*/
+body {
+    font-family: var(--fuente-principal);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header{
+    background-color: var(--color-fondo);
+    border-bottom: 0.5px solid var(--color-texto);
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 20px;
+}
+
+main{
+    flex: 1;
+    background-color: var(--color-fondo);
+    padding: 20px;
+}
+
+main img{
+    padding: 5px;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    flex-wrap:wrap;
+}
+
+nav a {
+    background-color: var(--color-principal);
+    color: var(--color-fondo);
+    padding: 12px 24px;
+    border-radius: var(--radio-borde);
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--color-terciario);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+footer{
+  background-color: var(--color-principal);
+  color: var(--color-fondo);
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 20px;
+  margin-top: 1.5rem;
+}
+
+/*===========================
+        Tipografía 
+===========================*/
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+    white-space: pre-line;
+}
+
+figcaption {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/*===========================
+         Contenedores 
+===========================*/
+.container {
+    width: 90%;
+    max-width: var(--ancho-maximo);
+    margin: 0 auto;
+}
+
+
+/*===========================
+     Utilidades/ Clases
+===========================*/
+.text-center {
+    text-align: center;
+}
+
+.oculto {
+    display: none;
+}
+
+.img-filas h2 {
+    margin-bottom: 1.25rem;
+}
+
+.sucursales {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    flex: 1;
+    padding: 0px 0px 20px 0px;
+}
+
+.sucursales figure {
+     flex: 1;
+     text-align: center;
+}
+
+.sucursales img {
+    width: 100%;
+    border-radius: 10%; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    margin-bottom: 10px;
+}
+
+.espacio-abajo{
+    padding-bottom: 1.25rem;
+}
+
+.espacio-general {
+    margin: 20px;
+}
