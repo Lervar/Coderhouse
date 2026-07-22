@@ -11,7 +11,7 @@
     --fuente-principal: "Inter", sans-serif;
     --color-principal: #345995;
     --color-secundario: #023618;
-    --color-terciario: #c3423f;
+    --color-terciario: #C1121F;
     --color-texto: #020202;
     --color-fondo: #f1edee;
 
@@ -127,22 +127,12 @@ main img {
     justify-self: center;
 }
 
-main h1 {
-    margin-bottom: 0.5rem;
-    text-align: center;
-    justify-self: center;
-}
-
-main h2 {
-    margin-bottom: 0.5rem;
-    text-align: center;
-    justify-self: center;
-}
-
-main h3 {
-    margin-bottom: 0.5rem;
-    text-align: center;
-    justify-self: center;
+main h1,
+main h2,
+main h3{
+    text-align:center;
+    justify-self:center;
+    margin-bottom:.5rem;
 }
 
 p {
@@ -259,7 +249,7 @@ figcaption {
     margin-top: 1rem;
 }
 
-/*Centrar la info de contacto y darle estilo*/
+/*Centrar la info de contacto y darle estilo en trabaja con nosotros*/
 .info-contacto {
     text-align: center;
     white-space: pre-line;
@@ -271,4 +261,20 @@ figcaption {
 /*Herramienta para sacar espacio */
 .saca-espacio {
     margin-bottom: 0;
+}
+
+/*Resaltamos la direccion de mail en trabaja con nosotros*/
+.resaltar-mail {
+    font-weight: 600;
+    font-size: 1.25rem;
+    padding: 0.5rem 0rem;
+    margin: 0.5rem 0rem 0.75rem 0rem;
+
+    display: flex;
+    justify-content: center;
+    
+    border-radius: var(--radio-borde);
+    background-color: var(--color-terciario);
+    color: var(--color-fondo);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
