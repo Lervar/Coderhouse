@@ -10,7 +10,7 @@
 :root{
     --fuente-principal: "Inter", sans-serif;
     --color-principal: #345995;
-    --color-secundario: #023618;
+    --color-secundario: #669BBC;
     --color-terciario: #C1121F;
     --color-texto: #020202;
     --color-fondo: #f1edee;
@@ -132,7 +132,7 @@ main h2,
 main h3{
     text-align:center;
     justify-self:center;
-    margin-bottom:.5rem;
+    margin-bottom: 0.5rem;
 }
 
 p {
@@ -145,6 +145,13 @@ img {
     max-width: 100%;
     display: block;
     height: auto;
+}
+
+figcaption {
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    margin-bottom: 1rem;
 }
 
 footer {
@@ -277,4 +284,76 @@ figcaption {
     background-color: var(--color-terciario);
     color: var(--color-fondo);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/*Le damos un estilo al h2 de index*/
+.estilo-h2-index {
+    padding: 1rem;
+    margin-bottom: 1rem;
+
+    display: flex;
+    justify-content: center;
+
+    border-radius: var(--radio-borde);
+    background-color: var(--color-principal);
+    color: var(--color-fondo);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/*Ordenamos las categorias del index con un grid-template-areas*/
+.orden-categorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas: 
+    "encendido encendido electricidad"
+    "encendido encendido inyeccion"
+    "instrumental iluminacion iluminacion"
+    "baterias iluminacion iluminacion"
+    "faros-led barrales barrales"
+    "faros-universales barrales barrales";
+    gap: 1rem;
+}
+
+.orden-categorias img {
+    margin: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.electricidad {
+    grid-area: electricidad;
+}
+
+.encendido {
+    grid-area: encendido;
+}
+
+.inyeccion {
+    grid-area: inyeccion;
+}
+
+.iluminacion {
+    grid-area: iluminacion;
+}
+
+.baterias {
+    grid-area: baterias;
+}
+
+.instrumental {
+    grid-area: instrumental;
+}
+
+.faros-universales {
+    grid-area: faros-universales;
+}
+
+.faros-led {
+    grid-area: faros-led;
+}
+
+.barrales {
+    grid-area: barrales;
 }
