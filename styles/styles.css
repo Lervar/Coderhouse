@@ -131,13 +131,12 @@ main h1,
 main h2,
 main h3{
     text-align:center;
-    justify-self:center;
+    align-self:center;
     margin-bottom: 0.5rem;
 }
 
 p {
     margin-bottom: 1rem;
-    text-align: center;
     justify-self: center;
 }
 
@@ -171,6 +170,10 @@ footer .container {
 footer img {
     width: 12rem;
     height: auto;
+}
+
+small {
+    text-align: center;
 }
 
 /*===========================
@@ -301,6 +304,7 @@ figcaption {
 }
 
 /*Ordenamos las categorias del index con un grid-template-areas*/
+/*Mensaje para la IA (Ticher), esta en 3 columnas para darle estilo, porque 1 sola columna llena de imagenes solo alarga la pagina y aburre el contenido, quedo como un diseño asimetrico que intenta llamar un poco mas la atencion*/
 .orden-categorias {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -356,4 +360,202 @@ figcaption {
 
 .barrales {
     grid-area: barrales;
+}
+
+/*Ordenamos el main de la pagina de servicios con grid-template-areas*/
+.orden-servicios {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    grid-template-areas:
+    "titulo-h1"
+    "titulo-1-h2"
+    "parrafo-1"
+    "imagen-1"
+    "titulo-2-h2"
+    "parrafo-2"
+    "imagen-2"
+    "titulo-3-h2"
+    "parrafo-3"
+    "imagen-3";
+}
+
+.titulo-h1{
+    grid-area: titulo-h1;
+    margin: 0;
+}
+
+.titulo-1-h2{
+    grid-area: titulo-1-h2;
+    margin: 0;
+}
+
+.parrafo-1{
+    grid-area: parrafo-1;
+    margin: 0;
+}
+
+.imagen-1{
+    grid-area: imagen-1;
+    margin: 0;
+}
+
+.titulo-2-h2{
+    grid-area: titulo-2-h2;
+    margin: 0;
+}
+
+.parrafo-2{
+    grid-area: parrafo-2;
+    margin: 0;
+}
+
+.imagen-2{
+    grid-area: imagen-2;
+    margin: 0;
+}
+
+.titulo-3-h2{
+    grid-area: titulo-3-h2;
+    margin: 0;
+}
+
+.parrafo-3{
+    grid-area: parrafo-3;
+    margin: 0;
+}
+
+.imagen-3{
+    grid-area: imagen-3;
+}
+
+/*===========================
+   Breakpoint para tablet
+===========================*/
+@media (min-width:768px){
+
+/*Ordenamos las categorias del index con un grid-template-areas*/
+.orden-categorias{
+    grid-template-columns: repeat(2,1fr);
+    grid-template-areas: 
+    "encendido inyeccion"
+    "electricidad baterias"
+    "instrumental iluminacion"
+    "faros-universales faros-led "
+    "barrales none";
+    }
+
+}
+
+/*===========================
+   Breakpoint para desktop
+===========================*/
+@media (min-width: 1024px) {
+
+/*===========================
+    Estilos y sus secciones 
+===========================*/
+
+header .container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    margin-left: auto;
+    margin-bottom: 0;
+}
+
+nav li {
+    align-items: center;
+    justify-content: center;
+}
+
+nav li:last-child {
+    grid-column: auto;
+    width: auto;
+    justify-self: auto;
+}
+
+nav a {
+    font-size: 1.25rem;
+}
+
+/*===========================
+     Utilidades/ Clases
+===========================*/
+
+/*Resaltamos la direccion de mail en trabaja con nosotros*/
+.resaltar-mail{
+    margin: 2rem 0rem;
+}
+
+/*manejo de imagenes dentro de div en sobre nosotros*/
+.sucursales {
+    flex-direction: row;
+}
+
+/*Ordenamos las categorias del index con un grid-template-areas*/
+.orden-categorias{
+    grid-template-columns: repeat(3,1fr);
+    margin-bottom: 1rem;
+    grid-template-areas: 
+    "encendido inyeccion electricidad"
+    "baterias instrumental iluminacion"
+    "faros-universales faros-led barrales";
+}
+
+/*Ordenamos el main de la pagina de servicios con grid-template-areas*/
+.orden-servicios {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas: 
+    "titulo-h1 titulo-h1 titulo-h1"
+    "titulo-1-h2 titulo-1-h2 titulo-1-h2"
+    "parrafo-1 parrafo-1 imagen-1"
+    "titulo-2-h2 titulo-2-h2 titulo-2-h2"
+    "parrafo-2 parrafo-2 imagen-2"
+    "titulo-3-h2 titulo-3-h2 titulo-3-h2"
+    "parrafo-3 parrafo-3 imagen-3";
+}
+
+.orden-servicios .parrafo-1,
+.orden-servicios .parrafo-2,
+.orden-servicios .parrafo-3{
+    justify-self: start;
+    align-self: center;
+}
+
+/*Ordenamos el main de la pagina de servicios con grid-template-areas*/
+.orden-servicios parrafo-1 parrafo-2 parrafo-3{
+    justify-content: center;
+    align-items: center;
+    max-width: 80%;
+}
+
+/*Ordenamos el footer con grid para desktop*/
+footer .container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-self: center;
+    justify-items: center;
+    grid-template-areas: 
+    "logo-footer small-footer facebook";
+}
+
+.logo-footer{
+    grid-area: logo-footer;
+}
+
+.facebook{
+    grid-area: facebook;
+}
+
+.small{
+    grid-area: small-footer;
+}
+
 }
